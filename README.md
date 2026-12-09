@@ -6,9 +6,11 @@
 
 首发适配 ZECTRIX NOTE4 黑白版。
 
-![衣候·YIHO](docs/preview.png)
+<p align="center">
+  <a href="docs/showcase/README.md"><img src="docs/showcase/01-brand.jpg" alt="衣候·YIHO 品牌海报：让每天的穿衣，恰如其候" width="400"></a>
+</p>
 
-*400×300 黑白墨卡 · 正式 Renderer 合成天气示例 · 非实机照片*
+[安装教程](docs/install.md) · [产品展示](docs/showcase/README.md) · [v0.2.0 Release](https://github.com/kuhngogogo/yiho/releases/tag/v0.2.0)
 
 ## 关于衣候
 
@@ -21,6 +23,10 @@
 除了今天和未来的天气，衣候还特意保留了过去两天的天气信息。因为冷暖不仅是一个数字，也是我们刚刚经历过的生活。参考前两天的气温与自己的穿衣体验，今天该多穿一点，还是少穿一点，也就有了更直观的依据。
 
 每天出门前，看一眼就好。
+
+![衣候·YIHO](docs/preview.png)
+
+*400×300 黑白墨卡 · 正式 Renderer 合成天气示例 · 非实机照片*
 
 ## 功能特点
 
@@ -45,6 +51,16 @@
 ### 开源，自主部署
 
 使用 Python 轻量运行，可部署在符合运行条件的个人电脑或家庭服务器上，无需依赖衣候提供的托管服务。
+
+## 设计与理念
+
+<p>
+  <a href="docs/showcase/README.md#yiho--02"><img src="docs/showcase/02-value.jpg" alt="YIHO 02：让天气预报，多一个答案" width="108"></a>
+  <a href="docs/showcase/README.md#yiho--03"><img src="docs/showcase/03-design.jpg" alt="YIHO 03：方寸之间，自有考量" width="108"></a>
+  <a href="docs/showcase/README.md#yiho--04"><img src="docs/showcase/04-lifestyle.jpg" alt="YIHO 04：每天出门前，看一眼就好" width="108"></a>
+</p>
+
+[查看四张完整海报](docs/showcase/README.md) · 海报中的设备、生活场景及天气为合成示例。
 
 ## 开始使用
 
