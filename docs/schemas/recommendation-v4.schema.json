@@ -1,0 +1,354 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "衣候 Recommendation Contract V4",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 4
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "minLength": 10,
+      "maxLength": 10
+    },
+    "day_role": {
+      "enum": ["history","today","future"]
+    },
+    "availability": {
+      "enum": ["available","unavailable","not_applicable"]
+    },
+    "thermal_level": {
+      "enum": ["T1","T2","T3","T4","T5","T6",null]
+    },
+    "outfit": {
+      "anyOf": [
+        {
+          "const": null
+        },
+        {
+          "$ref": "#/$defs/outfit"
+        }
+      ]
+    },
+    "weather_needs": {
+      "anyOf": [
+        {
+          "const": null
+        },
+        {
+          "type": "object",
+          "properties": {
+            "wind_protection": {
+              "enum": ["required","not_required","unknown"]
+            },
+            "rain_protection": {
+              "enum": ["required","not_required","unknown"]
+            }
+          },
+          "required": ["wind_protection","rain_protection"],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "reasons": {
+      "enum": [
+        [],
+        ["temperature"],
+        ["wind"],
+        ["temperature","wind"],
+        ["gust"],
+        ["temperature","gust"],
+        ["wind","gust"],
+        ["temperature","wind","gust"],
+        ["precipitation"],
+        ["temperature","precipitation"],
+        ["wind","precipitation"],
+        ["temperature","wind","precipitation"],
+        ["gust","precipitation"],
+        ["temperature","gust","precipitation"],
+        ["wind","gust","precipitation"],
+        ["temperature","wind","gust","precipitation"],
+        ["temperature_range"],
+        ["temperature","temperature_range"],
+        ["wind","temperature_range"],
+        ["temperature","wind","temperature_range"],
+        ["gust","temperature_range"],
+        ["temperature","gust","temperature_range"],
+        ["wind","gust","temperature_range"],
+        ["temperature","wind","gust","temperature_range"],
+        ["precipitation","temperature_range"],
+        ["temperature","precipitation","temperature_range"],
+        ["wind","precipitation","temperature_range"],
+        ["temperature","wind","precipitation","temperature_range"],
+        ["gust","precipitation","temperature_range"],
+        ["temperature","gust","precipitation","temperature_range"],
+        ["wind","gust","precipitation","temperature_range"],
+        ["temperature","wind","gust","precipitation","temperature_range"]
+      ]
+    },
+    "unmet_needs": {
+      "enum": [
+        [],
+        ["wind_protection"],
+        ["rain_protection"],
+        ["wind_protection","rain_protection"]
+      ]
+    },
+    "data_quality_notes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "enum": ["observation_missing","evidence_conflict"]
+          },
+          "signal": {
+            "enum": ["wind","gust","precipitation"]
+          }
+        },
+        "required": ["code","signal"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["schema_version","date","day_role","availability","thermal_level","outfit","weather_needs","reasons","unmet_needs","data_quality_notes"],
+  "additionalProperties": false,
+  "$defs": {
+    "outfit": {
+      "type": "object",
+      "properties": {
+        "base": {
+          "enum": [
+            ["tshirt_short"],
+            ["thermal_underwear","tshirt_short"],
+            ["tshirt_long"],
+            ["thermal_underwear","tshirt_long"],
+            ["sweatshirt"],
+            ["thermal_underwear","sweatshirt"]
+          ]
+        },
+        "mid": {
+          "type": "array",
+          "items": {
+            "enum": ["fleece","down_jacket"]
+          },
+          "maxItems": 1,
+          "uniqueItems": true
+        },
+        "shell": {
+          "type": "array",
+          "items": {
+            "enum": ["thin_jacket","shell_jacket"]
+          },
+          "maxItems": 1,
+          "uniqueItems": true
+        },
+        "bottom": {
+          "enum": [
+            ["shorts"],
+            ["trousers"],
+            ["long_johns","trousers"]
+          ]
+        },
+        "accessories": {
+          "type": "array",
+          "items": {
+            "const": "umbrella"
+          },
+          "maxItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": ["base","mid","shell","bottom","accessories"],
+      "additionalProperties": false,
+      "not": {
+        "properties": {
+          "base": {
+            "minItems": 2
+          },
+          "mid": {
+            "minItems": 1
+          },
+          "shell": {
+            "minItems": 1
+          },
+          "bottom": {
+            "minItems": 2
+          },
+          "accessories": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "day_role": {
+            "const": "history"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "availability": {
+            "const": "not_applicable"
+          },
+          "thermal_level": {
+            "const": null
+          },
+          "outfit": {
+            "const": null
+          },
+          "weather_needs": {
+            "const": null
+          },
+          "reasons": {
+            "const": []
+          },
+          "unmet_needs": {
+            "const": []
+          },
+          "data_quality_notes": {
+            "const": []
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "availability": {
+            "enum": ["available","unavailable"]
+          },
+          "weather_needs": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "availability": {
+            "const": "available"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outfit": {
+            "type": "object"
+          },
+          "thermal_level": {
+            "type": "string"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "weather_needs": {
+                  "properties": {
+                    "wind_protection": {
+                      "const": "required"
+                    }
+                  }
+                },
+                "outfit": {
+                  "properties": {
+                    "shell": {
+                      "not": {
+                        "contains": {
+                          "const": "shell_jacket"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "unmet_needs": {
+                  "contains": {
+                    "const": "wind_protection"
+                  }
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "unmet_needs": {
+                  "not": {
+                    "contains": {
+                      "const": "wind_protection"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "weather_needs": {
+                  "properties": {
+                    "rain_protection": {
+                      "const": "required"
+                    }
+                  }
+                },
+                "outfit": {
+                  "properties": {
+                    "accessories": {
+                      "not": {
+                        "contains": {
+                          "const": "umbrella"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "unmet_needs": {
+                  "contains": {
+                    "const": "rain_protection"
+                  }
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "unmet_needs": {
+                  "not": {
+                    "contains": {
+                      "const": "rain_protection"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "else": {
+        "properties": {
+          "outfit": {
+            "const": null
+          },
+          "unmet_needs": {
+            "const": []
+          }
+        }
+      }
+    }
+  ]
+}

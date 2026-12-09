@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "衣候 V2 Recommendation Contract V3",
+  "description": "逐日结构及校验边界，含双层 Bottom 和六件上限。数据质量条目、需求码注册表和部分空值语义待确认。",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "date",
+    "day_role",
+    "availability",
+    "thermal_level",
+    "outfit",
+    "weather_needs",
+    "reasons",
+    "unmet_needs",
+    "data_quality_notes"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "description": "Recommendation Contract 独立版本。",
+      "type": "integer",
+      "const": 3
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "day_role": {
+      "enum": [
+        "history",
+        "today",
+        "future"
+      ]
+    },
+    "availability": {
+      "enum": [
+        "available",
+        "unavailable",
+        "not_applicable"
+      ]
+    },
+    "thermal_level": {
+      "enum": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6",
+        null
+      ],
+      "description": "有值时为 T1–T6。各日角色与可用状态的 null 规则待确认。"
+    },
+    "outfit": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "weather_needs": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "wind_protection": {
+              "enum": [
+                "required",
+                "not_required",
+                "unknown"
+              ]
+            },
+            "rain_protection": {
+              "enum": [
+                "required",
+                "not_required",
+                "unknown"
+              ]
+            },
+            "humidity_adjustment": {
+              "description": "值类型和空值语义待核对。"
+            },
+            "layering": {
+              "description": "值类型和空值语义待核对。"
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "有对象时校验已确认的风雨状态。整体 null 的适用范围及其他子字段语义待确认。"
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reason_code"
+      }
+    },
+    "unmet_needs": {
+      "type": "array",
+      "description": "最终穿搭未覆盖的已确认风雨防护需求，按防风、防雨排序。",
+      "uniqueItems": true,
+      "items": {
+        "enum": ["wind_protection", "rain_protection"]
+      },
+      "anyOf": [
+        { "maxItems": 1 },
+        { "prefixItems": [{ "const": "wind_protection" }, { "const": "rain_protection" }] }
+      ]
+    },
+    "data_quality_notes": {
+      "type": "array",
+      "description": "保留工作区草案的结构化条目容器作暂行校验。完整容器与空值规则、条目字段及其取值待确认。",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "availability": {
+            "const": "available"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outfit": {
+            "$ref": "#/$defs/outfit"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "outfit": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "day_role": {
+            "const": "history"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "availability": {
+            "const": "not_applicable"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "availability": {
+            "enum": [
+              "available",
+              "unavailable"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": ["outfit", "weather_needs"],
+        "properties": {
+          "outfit": {
+            "type": "object",
+            "required": ["shell"],
+            "properties": {
+              "shell": {
+                "type": "array",
+                "not": { "contains": { "const": "shell_jacket" } }
+              }
+            }
+          },
+          "weather_needs": {
+            "type": "object",
+            "required": ["wind_protection"],
+            "properties": {
+              "wind_protection": { "const": "required" }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "unmet_needs": { "contains": { "const": "wind_protection" } }
+        }
+      },
+      "else": {
+        "properties": {
+          "unmet_needs": { "not": { "contains": { "const": "wind_protection" } } }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": ["outfit", "weather_needs"],
+        "properties": {
+          "outfit": {
+            "type": "object",
+            "required": ["accessories"],
+            "properties": {
+              "accessories": {
+                "type": "array",
+                "not": { "contains": { "const": "umbrella" } }
+              }
+            }
+          },
+          "weather_needs": {
+            "type": "object",
+            "required": ["rain_protection"],
+            "properties": {
+              "rain_protection": { "const": "required" }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "unmet_needs": { "contains": { "const": "rain_protection" } }
+        }
+      },
+      "else": {
+        "properties": {
+          "unmet_needs": { "not": { "contains": { "const": "rain_protection" } } }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "outfit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "base",
+        "mid",
+        "shell",
+        "bottom",
+        "accessories"
+      ],
+      "properties": {
+        "base": {
+          "type": "array",
+          "uniqueItems": true,
+          "oneOf": [
+            {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "tshirt_short",
+                  "tshirt_long",
+                  "sweatshirt"
+                ]
+              },
+              "uniqueItems": true,
+              "minItems": 1,
+              "maxItems": 1
+            },
+            {
+              "minItems": 2,
+              "maxItems": 2,
+              "prefixItems": [
+                {
+                  "const": "thermal_underwear"
+                },
+                {
+                  "enum": [
+                    "tshirt_short",
+                    "tshirt_long",
+                    "sweatshirt"
+                  ]
+                }
+              ],
+              "items": false
+            }
+          ]
+        },
+        "mid": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "fleece",
+              "down_jacket"
+            ]
+          },
+          "uniqueItems": true,
+          "maxItems": 1
+        },
+        "shell": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "thin_jacket",
+              "shell_jacket"
+            ]
+          },
+          "uniqueItems": true,
+          "maxItems": 1
+        },
+        "bottom": {
+          "type": "array",
+          "uniqueItems": true,
+          "oneOf": [
+            {
+              "minItems": 1,
+              "maxItems": 1,
+              "items": {
+                "enum": [
+                  "shorts",
+                  "trousers"
+                ]
+              }
+            },
+            {
+              "minItems": 2,
+              "maxItems": 2,
+              "prefixItems": [
+                {
+                  "const": "long_johns"
+                },
+                {
+                  "enum": [
+                    "shorts",
+                    "trousers"
+                  ]
+                }
+              ],
+              "items": false
+            }
+          ]
+        },
+        "accessories": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "umbrella"
+            ]
+          },
+          "uniqueItems": true
+        }
+      },
+      "not": {
+        "description": "当前槽位上限下，唯一可能的七件分布。",
+        "properties": {
+          "base": {
+            "minItems": 2
+          },
+          "mid": {
+            "minItems": 1
+          },
+          "shell": {
+            "minItems": 1
+          },
+          "bottom": {
+            "minItems": 2
+          },
+          "accessories": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "reason_code": {
+      "type": "string",
+      "enum": [
+        "temperature",
+        "low_temperature",
+        "high_temperature",
+        "wind",
+        "gust",
+        "precipitation",
+        "temperature_range",
+        "data_unavailable"
+      ]
+    }
+  }
+}

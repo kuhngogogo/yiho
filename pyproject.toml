@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yiho"
+version = "0.2.0"
+description = "衣候·YIHO — Weather and outfit guidance for e-ink displays"
+authors = [{name = "Kuhn"}]
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "requests",
+    "urllib3>=2",
+    "PyJWT[crypto]",
+    "Pillow>=13.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/kuhngogogo/yiho"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+yihou_weather = ["assets/garment-assets/manifest.json", "assets/garment-assets/*/*.svg", "assets/garment-assets/*/*.png", "assets/recommendation-v3-history.schema.json"]

@@ -1,0 +1,1 @@
+"""Synthetic QWeather payload builders."""

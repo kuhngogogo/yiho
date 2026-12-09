@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "garments": [
+    {
+      "garment_id": "tshirt_short",
+      "name": "短袖T恤",
+      "svg": {
+        "path": "tshirt_short/tshirt_short.svg",
+        "format": "SVG",
+        "sha256": "18646a6a87db78021f8e35def4e691b972916e6186368ed4cfc4fe0925b9721f"
+      },
+      "png": [
+        {
+          "path": "tshirt_short/tshirt_short_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "931f7bb4a657529ba859b6759188728a50fcdf3d6fcfe3ef61cb435486017569"
+        },
+        {
+          "path": "tshirt_short/tshirt_short_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "fa43b34da44a71ea9d9a652f8303aa77f67939f977b621e0fedaf9f2503cdecc"
+        },
+        {
+          "path": "tshirt_short/tshirt_short_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "99235a6b5cc314f72198343015195e8fb150674b06e32eced8e09f9855eb807d"
+        },
+        {
+          "path": "tshirt_short/tshirt_short_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "e6722d9e73417f6bd81eb6f4d83bc26be14f5242ddf7592637ae6c967bc29053"
+        }
+      ]
+    },
+    {
+      "garment_id": "tshirt_long",
+      "name": "长袖T恤",
+      "svg": {
+        "path": "tshirt_long/tshirt_long.svg",
+        "format": "SVG",
+        "sha256": "e1d33a4def3dfbfb9eee687253415b2b1c7c16f813fa3ab5efecede8e4ab9fd7"
+      },
+      "png": [
+        {
+          "path": "tshirt_long/tshirt_long_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "09320e247d68e8e48fa234f1f307a942448258e8bd45bb6e7d98ea04b12ad1e8"
+        },
+        {
+          "path": "tshirt_long/tshirt_long_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "e157670334027a869f26d59b5c3bf4e4c8c9345080048b8e6a24632fd0f5d592"
+        },
+        {
+          "path": "tshirt_long/tshirt_long_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "7e1fdeaf594ac77884011158f318fc48e263a99e41f5537295098bcd06d8c667"
+        },
+        {
+          "path": "tshirt_long/tshirt_long_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "5438edb9ea6feb65c4fc8b89ca42b4acdcb1aafb233d3695a71bd2ab3c3f0508"
+        }
+      ]
+    },
+    {
+      "garment_id": "sweatshirt",
+      "name": "卫衣",
+      "svg": {
+        "path": "sweatshirt/sweatshirt.svg",
+        "format": "SVG",
+        "sha256": "7bf7155214d5a966f30fdedade81a5674ffeeab9e6f6bca9f15c6ca16e48b0f3"
+      },
+      "png": [
+        {
+          "path": "sweatshirt/sweatshirt_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "27a7d5edf48668a0921b70ac2efecf30d909bed31b8744a19ecb8bd74fbe826f"
+        },
+        {
+          "path": "sweatshirt/sweatshirt_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "1fe064e445eb9d681d186a172ab2123bebca8c823c6b31af56bc85c0b02465d8"
+        },
+        {
+          "path": "sweatshirt/sweatshirt_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "3045b173d6bc92b8bf1b3e5117d787508dcca4ce12908dc2aa08ff53e52ea1b4"
+        },
+        {
+          "path": "sweatshirt/sweatshirt_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "51f1f6c52e2bfe25a071bbeb4d96e2c0923a4aa4121e530b12f3a5a88dab3962"
+        }
+      ]
+    },
+    {
+      "garment_id": "thermal_underwear",
+      "name": "保暖内衣",
+      "svg": {
+        "path": "thermal_underwear/thermal_underwear.svg",
+        "format": "SVG",
+        "sha256": "a916b56ef6a8ed7de2654642dca2285fd5a426b2a368d49691647810f2a30585"
+      },
+      "png": [
+        {
+          "path": "thermal_underwear/thermal_underwear_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "1c0e6e5e36e26679ed6cfc1a5672bcd17ee75bc2734a9e6110b40ea84f5c8000"
+        },
+        {
+          "path": "thermal_underwear/thermal_underwear_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "99e43639359b609c82696d8341e6bedeece7dd0e21a311adbffc0ff87acbb8dd"
+        },
+        {
+          "path": "thermal_underwear/thermal_underwear_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "546a707a260b97605f7ab2e5169f383b62870fa979e8b3095558208957519073"
+        },
+        {
+          "path": "thermal_underwear/thermal_underwear_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "a99548b0685829272d9b80c69f4c7bfcd6ad3718df0d292dad1bdb9dcfd98bc1"
+        }
+      ]
+    },
+    {
+      "garment_id": "fleece",
+      "name": "抓绒衣",
+      "svg": {
+        "path": "fleece/fleece.svg",
+        "format": "SVG",
+        "sha256": "28c96a3579be0d724795fbb9e3b17d8f37fb5b3ea8a4e5954c618e140ac5393b"
+      },
+      "png": [
+        {
+          "path": "fleece/fleece_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "4cc896d9526960ba563e7c23c351e62211afc75c6f7b56f2fd55a7051a2a81e7"
+        },
+        {
+          "path": "fleece/fleece_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "6ca2cf4962fb270d3ad788328da02e3d8714dc5b1a51e1b3e71fa3e654b8a103"
+        },
+        {
+          "path": "fleece/fleece_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "1effe2fa2174cb5b4f3f0935231708d3cc3fd31479058dce71c5906ae7f33d79"
+        },
+        {
+          "path": "fleece/fleece_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "481c59ca20e73bce895f731687c7782fcd54e6271d6621cb9349b3a937a82e9f"
+        }
+      ]
+    },
+    {
+      "garment_id": "thin_jacket",
+      "name": "薄夹克",
+      "svg": {
+        "path": "thin_jacket/thin_jacket.svg",
+        "format": "SVG",
+        "sha256": "2708bab08ca68096a195b5086e6dfe035e3d1312cb2a7d4a48d586fa908b19cf"
+      },
+      "png": [
+        {
+          "path": "thin_jacket/thin_jacket_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "a3b27da4f52e7fb98ec100685cc2e03359e2bf68f075f177483d54ea8be0dd39"
+        },
+        {
+          "path": "thin_jacket/thin_jacket_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "c1d8f7d715649ffbc8479481c5ef9b4dd229788a1452bd4cee4efed028f7307c"
+        },
+        {
+          "path": "thin_jacket/thin_jacket_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "b75a1bae847db702db782fb4f2da79fbda21737e2763e4b9e694b466f0287607"
+        },
+        {
+          "path": "thin_jacket/thin_jacket_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "b0a0d35cf17a27a39a3eab8db0445919a70e45c0f0b1b89f6fe8b4d170cf42eb"
+        }
+      ]
+    },
+    {
+      "garment_id": "shell_jacket",
+      "name": "冲锋衣",
+      "svg": {
+        "path": "shell_jacket/shell_jacket.svg",
+        "format": "SVG",
+        "sha256": "d0616dbdeba3afb6f31a499622bd81a3613263f1d03947ac52e9db9461175f12"
+      },
+      "png": [
+        {
+          "path": "shell_jacket/shell_jacket_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "261a7bdbe91f53594631534b5506529fe327f6b098d7779ab33d271315fbb212"
+        },
+        {
+          "path": "shell_jacket/shell_jacket_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "3c9bac682f48073540e08d0ec4193db7a6e2b6fabc644d5e60d10fa636a2bc84"
+        },
+        {
+          "path": "shell_jacket/shell_jacket_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "c0085daf18839cfc423457685760f35a97c55fecad1ef807ad22d643e1572e5b"
+        },
+        {
+          "path": "shell_jacket/shell_jacket_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "646f7203b84c39fa192004fda9c8dbdbd1781a07a18d1bf0ebb72bd90159f279"
+        }
+      ]
+    },
+    {
+      "garment_id": "down_jacket",
+      "name": "羽绒服",
+      "svg": {
+        "path": "down_jacket/down_jacket.svg",
+        "format": "SVG",
+        "sha256": "becf0c48ddacd19e20695dc6d92f110a3fd57954252fd8bb409dc48bfeddc76b"
+      },
+      "png": [
+        {
+          "path": "down_jacket/down_jacket_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "d32efbab3992b1a1a0e1a999062b2e5921defd6c0884917a84ab05fefff27d3b"
+        },
+        {
+          "path": "down_jacket/down_jacket_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "bb34c6cfb0022054e29e08dac60d0d7094a68d3a1342f1d7d0ee4be8fd7a7613"
+        },
+        {
+          "path": "down_jacket/down_jacket_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "71fce4ad480b646dd0a786a5804d4c3caa61517fb0e1c45ec79ff28fadac2db9"
+        },
+        {
+          "path": "down_jacket/down_jacket_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "f3bb0f9477b77f4f4ef0b7ad7cf239f797b24b63388b7d3997b765b66ae153b5"
+        }
+      ]
+    },
+    {
+      "garment_id": "shorts",
+      "name": "短裤",
+      "svg": {
+        "path": "shorts/shorts.svg",
+        "format": "SVG",
+        "sha256": "b8eb83a5727a85634750b52b96dbe0efe0fecd268f9e0bb71eb3b81d5ffaf6c3"
+      },
+      "png": [
+        {
+          "path": "shorts/shorts_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "b239c506425c396088e1433fdef4b56bab275795d517230a8237ae7dba2918c0"
+        },
+        {
+          "path": "shorts/shorts_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "a4dfc1685cc5e20517ac4a6f99b0f27100f6710ca3b17ad3ae94a5d39e91f5ab"
+        },
+        {
+          "path": "shorts/shorts_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "f8e85e5bb82af5c723f6b6d3b7077a06e909beacd301994aabd08ba9c0e60ffa"
+        },
+        {
+          "path": "shorts/shorts_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "8e6d3aa07cc37e0e1d45f4b8cf0f50942e7049d99c2661abfec0436a0b8e04d7"
+        }
+      ]
+    },
+    {
+      "garment_id": "trousers",
+      "name": "长裤",
+      "svg": {
+        "path": "trousers/trousers.svg",
+        "format": "SVG",
+        "sha256": "33f68ea930d1c36e278ca3d9733b88784682ff360876fb74a2f757fe4913082d"
+      },
+      "png": [
+        {
+          "path": "trousers/trousers_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "3f2e0b090810cba94455ba4cf9098889a64c584cef6933524c5d1e8efef86be3"
+        },
+        {
+          "path": "trousers/trousers_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "6e668f77b5df4e3b0b8215f723eed5859d760ea408efb47cdc3d04f5495b9ad0"
+        },
+        {
+          "path": "trousers/trousers_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "be950db5df7a07b5d872d07eed4969416c980486d783c22c8b896be7b4ecdb21"
+        },
+        {
+          "path": "trousers/trousers_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "1269f88d20157e998450b153468cfdcbddb964797884ac357ff86f17a442cd02"
+        }
+      ]
+    },
+    {
+      "garment_id": "long_johns",
+      "name": "秋裤",
+      "svg": {
+        "path": "long_johns/long_johns.svg",
+        "format": "SVG",
+        "sha256": "905d35acdf68b55a959de33ed53a2f96e5a93af340000e974122a353706e010b"
+      },
+      "png": [
+        {
+          "path": "long_johns/long_johns_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "e0c2f2a688d2201306645bf28aa3fbb522c1da69b491e1e236eecbda3c3d06d3"
+        },
+        {
+          "path": "long_johns/long_johns_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "69ba0b2e8ea67b56c4bd726e9489d8db58960b89a78462a43f01a9b9e7bee743"
+        },
+        {
+          "path": "long_johns/long_johns_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "6d1d3df181c4332a31873525bbd4ba73cbedf68f33f69c53ddfbc067541b7c3b"
+        },
+        {
+          "path": "long_johns/long_johns_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "8d4303e46b9cec1b212c4c0bc53684e4d1f8faf78560b104b508954a77ad5402"
+        }
+      ]
+    },
+    {
+      "garment_id": "umbrella",
+      "name": "雨伞",
+      "svg": {
+        "path": "umbrella/umbrella.svg",
+        "format": "SVG",
+        "sha256": "7075f37426847df0396fe43d8961000d144f8988b0b50797af57ee18e2daeccb"
+      },
+      "png": [
+        {
+          "path": "umbrella/umbrella_36.png",
+          "format": "PNG",
+          "size_px": 36,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "c338fcba11b86177672dabc312dc29b0511565042016d83895c24b33648e4ea6"
+        },
+        {
+          "path": "umbrella/umbrella_40.png",
+          "format": "PNG",
+          "size_px": 40,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "c129f0e61924fb5812cda6fe2f6ec442683ffb3fe2a97513273ae3f2567c3532"
+        },
+        {
+          "path": "umbrella/umbrella_56.png",
+          "format": "PNG",
+          "size_px": 56,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "c0dae5d24823cbdf5bf6fc4b9a59c607dede5da9086d04ce1281eac866273614"
+        },
+        {
+          "path": "umbrella/umbrella_64.png",
+          "format": "PNG",
+          "size_px": 64,
+          "mode": "1",
+          "bit_depth": 1,
+          "sha256": "bf516d25f1bdc7f64d886e42cc643ed100cf7656f707b9d884e639e65e97d8ea"
+        }
+      ]
+    }
+  ]
+}

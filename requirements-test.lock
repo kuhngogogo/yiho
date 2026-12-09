@@ -1,0 +1,5 @@
+# Offline V2 acceptance on Ubuntu x86_64 / CPython 3.12.
+# Use the preinstalled Ubuntu copies for these test-only dependencies.
+attrs==23.2.0
+jsonschema==4.10.3
+pyrsistent==0.20.0

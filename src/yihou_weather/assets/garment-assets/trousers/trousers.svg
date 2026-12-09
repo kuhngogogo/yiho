@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <g fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round">
+    <path id="outline" d="M 10.25 3.7 Q 18 3.32 25.75 3.7 C 27.15 7.1 27.3 11.1 27.15 15.03 L 26.95 30.8 Q 26.94 32.0 26.4 32.05 L 21.05 32.05 L 20.7 22.55 Q 20.05 16.7 18 13.85 Q 15.95 16.7 15.3 22.55 L 14.95 32.05 L 9.6 32.05 Q 9.06 32 9.05 30.8 L 8.85 15.03 C 8.7 11.1 8.85 7.1 10.25 3.7 Z" stroke-width="1.45"/>
+    <path id="waistband" d="M 9.3 7.35 Q 18 7.95 26.7 7.35" stroke-width="1.0"/>
+  </g>
+</svg>

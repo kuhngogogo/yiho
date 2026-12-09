@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <g fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round">
+    <path id="outline" d="M 13.25 5.3 Q 18 4.68 22.75 5.3 L 24.2 7.3 L 28.0 9.75 Q 29.0 10.4 29.45 12.3 L 31.3 26.0 L 27.3 26.9 L 24.95 17.5 Q 24.8 22.0 25.15 27.77 L 24.55 29.1 Q 18 29.75 11.45 29.1 L 10.85 27.77 Q 11.2 22.0 11.05 17.5 L 8.7 26.9 L 4.7 26.0 L 6.55 12.3 Q 7.0 10.4 8.0 9.75 L 11.8 7.3 L 13.25 5.3 Z" stroke-width="1.47"/>
+    <path id="flat-collar" d="M 12.2 7.6 L 15.0 10.8 L 18.5 9.2 L 21.25 10.8 L 23.8 7.55" stroke-width="1.0"/>
+    <path id="zip" d="M 18.5 9.2 L 18.5 27.2" stroke-width="0.96"/>
+  </g>
+</svg>

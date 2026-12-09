@@ -1,0 +1,15 @@
+# Copy to ~/.config/yihou-weather-cloud/config.toml with mode 0600.
+api_host = "replace-me.qweatherapi.com"
+developer_id = "ReplaceMe"
+project_id = "ReplaceMe"
+credential_id = "ReplaceMe"
+private_key_path = "/home/your-user/.config/yihou-weather-cloud/qweather-ed25519-private.pem"
+city = "杭州"
+timezone = "Asia/Shanghai"
+forecast_refresh_hours = 3
+
+[cloud]
+enabled = false
+device_id = "00:00:00:00:00:00"
+page_id = 1
+api_key_file = "/home/your-user/.config/yihou-weather-cloud/zectrix.key"

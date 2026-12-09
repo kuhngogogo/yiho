@@ -1,0 +1,38 @@
+# Python 环境和工具缓存
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# 本地凭据
+.env
+.env.*
+!.env.example
+config.toml
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+credentials.json
+secrets.json
+
+# 运行日志和天气数据缓存
+logs/
+*.log
+*.log.*
+/.cache/yihou-weather/
+/cache/weather/
+
+# Build and local output
+build/
+dist/
+*.whl

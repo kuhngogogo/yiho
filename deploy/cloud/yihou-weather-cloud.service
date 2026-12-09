@@ -1,0 +1,12 @@
+[Unit]
+Description=YIHO Cloud runtime
+
+[Service]
+Type=simple
+ExecStart=%h/.local/opt/yihou-weather-cloud/venv/bin/python -B -m yihou_weather serve --live
+UMask=0077
+TimeoutStopSec=90s
+Restart=no
+
+[Install]
+WantedBy=default.target

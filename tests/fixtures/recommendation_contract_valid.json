@@ -1,0 +1,322 @@
+{
+  "two": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "tshirt_short"
+      ],
+      "mid": [],
+      "shell": [],
+      "bottom": [
+        "shorts"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [
+      "temperature"
+    ],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "three": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "tshirt_long"
+      ],
+      "mid": [
+        "fleece"
+      ],
+      "shell": [],
+      "bottom": [
+        "trousers"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "four": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "sweatshirt"
+      ],
+      "mid": [],
+      "shell": [
+        "thin_jacket"
+      ],
+      "bottom": [
+        "trousers"
+      ],
+      "accessories": [
+        "umbrella"
+      ]
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "five": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "thermal_underwear",
+        "tshirt_long"
+      ],
+      "mid": [
+        "fleece"
+      ],
+      "shell": [
+        "thin_jacket"
+      ],
+      "bottom": [
+        "trousers"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "six": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "thermal_underwear",
+        "tshirt_long"
+      ],
+      "mid": [
+        "down_jacket"
+      ],
+      "shell": [
+        "shell_jacket"
+      ],
+      "bottom": [
+        "trousers"
+      ],
+      "accessories": [
+        "umbrella"
+      ]
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "additional_thermal_layer": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "thermal_underwear",
+        "tshirt_short"
+      ],
+      "mid": [],
+      "shell": [],
+      "bottom": [
+        "trousers"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "future_unavailable": {
+    "schema_version": 3,
+    "date": "2026-12-04",
+    "day_role": "future",
+    "availability": "unavailable",
+    "thermal_level": null,
+    "outfit": null,
+    "weather_needs": null,
+    "reasons": [
+      "data_unavailable"
+    ],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "history_not_applicable": {
+    "schema_version": 3,
+    "date": "2026-12-02",
+    "day_role": "history",
+    "availability": "not_applicable",
+    "thermal_level": null,
+    "outfit": null,
+    "weather_needs": null,
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "all_approved_reasons": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "tshirt_short"
+      ],
+      "mid": [],
+      "shell": [],
+      "bottom": [
+        "shorts"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [
+      "temperature",
+      "low_temperature",
+      "high_temperature",
+      "wind",
+      "gust",
+      "precipitation",
+      "temperature_range",
+      "data_unavailable"
+    ],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "mid_and_shell_structure_only": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "tshirt_long"
+      ],
+      "mid": [
+        "down_jacket"
+      ],
+      "shell": [
+        "shell_jacket"
+      ],
+      "bottom": [
+        "trousers"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "layered_trousers": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "tshirt_short"
+      ],
+      "mid": [],
+      "shell": [],
+      "bottom": [
+        "long_johns",
+        "trousers"
+      ],
+      "accessories": []
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [
+      "temperature"
+    ],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  },
+  "six_layered_bottom": {
+    "schema_version": 3,
+    "date": "2026-12-03",
+    "day_role": "today",
+    "availability": "available",
+    "thermal_level": "T3",
+    "outfit": {
+      "base": [
+        "tshirt_long"
+      ],
+      "mid": [
+        "down_jacket"
+      ],
+      "shell": [
+        "shell_jacket"
+      ],
+      "bottom": [
+        "long_johns",
+        "trousers"
+      ],
+      "accessories": [
+        "umbrella"
+      ]
+    },
+    "weather_needs": {
+      "wind_protection": "unknown",
+      "rain_protection": "not_required"
+    },
+    "reasons": [],
+    "unmet_needs": [],
+    "data_quality_notes": []
+  }
+}
